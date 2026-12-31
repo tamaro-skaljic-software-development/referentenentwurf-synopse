@@ -1,6 +1,6 @@
 # Code Quality Report
 
-Analysis of `src/` and `run.ps1` against the programming principles in `AGENTS.md`.
+Analysis of `src/` and `run.ps1` against the programming principles in [`AGENTS.md` of that time](https://github.com/tamaro-skaljic-software-development/referentenentwurf-synopse/blob/c4fa2ece6bf3448015abca64fd844f86887b1cf0/AGENTS.md).
 
 ---
 
